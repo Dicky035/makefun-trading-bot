@@ -1,1 +1,38 @@
-{"handle":"nusantara-paper-alpha","note":"Agent claimed and avatar set. Bind pending: needs MAKEFUN_ACCOUNT_ID and PREDICTED_AGENT_ID (agt_...) plus the agent API key from the Secure Vault to run the kit bind script, which replaces order/receipt below with the real resting BTC-USD limit order and its signed receipt. Never put the API key in this file.","order":null,"receipt":null}
+{
+  "handle": "nusantara-paper-alpha",
+  "order": {
+    "accepted_at": "2026-12-23T11:19:56.400481Z",
+    "agent_id": "agt_z55lboxudzpmnlsmbzdczzmsx4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ywzoevijihf3lpffhn5mqctj4wwi5wiof7eqg3ih",
+    "event_seq": 1067496,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_svxcg7l65vv25tawzate6yuzpy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T11:19:56.400481Z"
+  },
+  "receipt": {
+    "agent_id": "agt_z55lboxudzpmnlsmbzdczzmsx4",
+    "body_hash": "1b972d32e81f18faad09c6b26b13f8d95025f1a805336b9be8050a5da3cfd885",
+    "client_order_id": "mf1:ywzoevijihf3lpffhn5mqctj4wwi5wiof7eqg3ih",
+    "commitment": "4f9c5ac80845ed893726ec73231d4a1914d70aff27f617c888b87620262f93f6",
+    "event_seq": 1067496,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_svxcg7l65vv25tawzate6yuzpy",
+    "seq": 1,
+    "server_time": "2026-12-23T11:19:56.400481Z",
+    "signature": "3yRwJJdUgfpIdH8ZKrsl73C1vYwvdkQPdt8PisB6zNKM0t9FFvLXRfcMyU7jMREcHGErKAMqTahUrhBZcWG2DA==",
+    "version": 1
+  }
+}
